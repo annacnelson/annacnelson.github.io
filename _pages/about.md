@@ -24,13 +24,14 @@ Outside of mathematics, I enjoy [disc golf](https://www.pdga.com/player/149354),
  <hr/>
  
 ##### Upcoming Activities<br/> 
-* November 2026, Participant, [AIM SQuaRE for research collaboration](https://aimath.org/programs/squares/), Pasadena, CA
-* November 2026, Invited speaker, [Kennesaw State Mathematics Colloquium](https://campus.kennesaw.edu/colleges-departments/csm/academics/mathematics/index.php), Kennesaw, GA
 * January 2027, Participant, [NITMB Focused Research Group for research collaboration](https://www.nitmb.org/focused-research-group-awards/), Chicago, IL
 * January 2027, Invited speaker, [Joint Mathematics Meeting](https://jointmathematicsmeetings.org/jmm), Chicago, IL
+* May 2027, Invited speaker, [SIAM Conference on Applications of Dynamical Systems](https://www.siam.org/conferences-events/siam-conferences/ds27/), Atlanta, GA
 
 <details close>
 <summary>Recent Activities</summary> 
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; November 2026, Invited speaker, <a href="https://campus.kennesaw.edu/colleges-departments/csm/academics/mathematics/index.php">Kennesaw State Mathematics Colloquium</a>, Kennesaw, GA<br/>
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; November 2026, Participant, Participant, <a href = "https://aimath.org/programs/squares/">AIM SQuaRE for research collaboration</a>, Pasadena, CA <br/>
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; October 2026, Invited speaker, <a href="https://siamnnp2026.sciencesconf.org">SIAM New York-New Jersey-Pennsylvania Annual Sectional Meeting</a>, Piscataway, NJ<br/>
    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; October 2026, Invited speaker, <a href="https://www.math.ttu.edu/events/seminars/biomath/2026/fall/">Texas Tech Biomathematics Seminar</a>, Online<br/>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; July 2026, Special session organizer and invited speaker, <a href="https://ecmtb2026.org">ECMTB/SMB 2026</a>, Graz, Austria<br/>
